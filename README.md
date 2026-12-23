@@ -17,4 +17,6 @@ AI platforms and DevOps/SRE — data pipelines, orchestration and infrastructure
 
 ## Elsewhere
 - LinkedIn: https://www.linkedin.com/in/chaitanya-kamble
+- Portfolio: https://ckl0.github.io
+- Data portfolio (Codebasics): https://codebasics.io/portfolio/Chaitanya-kamble
 - Instagram (AI in simple words, Hinglish): https://www.instagram.com/ck.builds.ai
