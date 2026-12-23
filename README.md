@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Chaitanya Kamble 👋
 
-<!--
-**ckl0/ckl0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Production / Application Support Lead** · Pune, India · 4+ years
 
-Here are some ideas to get you started:
+I keep production systems running for 50+ client environments across NA, NEU and APAC — incident management, monitoring, RCA, and automation that removes manual work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+- **Support & ITSM:** ServiceNow, incident/problem/change management, SLA-driven operations, team lead for 12
+- **Monitoring & observability:** Zabbix, Grafana, Dynatrace, LogicMonitor, Azure Monitor, Application Insights, Log Analytics
+- **Cloud:** Microsoft Azure — AZ-104 (Administrator), AZ-305 (Solutions Architect), AZ-900, AI-900, PL-300
+- **Automation:** Python, PowerShell, Power Automate, SQL
+  - P1/P2 alert automation → ~80% faster time-to-notice
+  - Shift-handover automation → ~65% less manual effort
+
+## Currently learning
+AI platforms and DevOps/SRE — data pipelines, orchestration and infrastructure as code, building small hands-on projects as I learn.
+
+## Elsewhere
+- LinkedIn: https://www.linkedin.com/in/chaitanya-kamble
+- Instagram (AI in simple words, Hinglish): https://www.instagram.com/ck.builds.ai
